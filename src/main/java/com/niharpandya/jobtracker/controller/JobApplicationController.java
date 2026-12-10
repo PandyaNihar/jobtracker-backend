@@ -23,7 +23,10 @@ import org.springframework.web.bind.annotation.CrossOrigin;
 
 @RestController
 @RequestMapping("/api/jobs")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+        "http://localhost:5173",
+        "https://jobtracker-frontend-navy.vercel.app"
+})
 public class JobApplicationController {
 
     private final JobApplicationRepository repository;
